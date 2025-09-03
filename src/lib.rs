@@ -32,6 +32,7 @@ pub use crate::{
 };
 
 mod icm42670blocking;
+mod icm42670async;
 mod config;
 mod error;
 mod register;
@@ -45,3 +46,4 @@ pub mod prelude {
 }
 
 pub use icm42670blocking::Icm42670Blocking;
+pub use icm42670async::Icm42670Async;
